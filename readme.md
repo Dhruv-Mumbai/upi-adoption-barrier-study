@@ -1,5 +1,6 @@
 # UPI & Digital Payments Adoption & UX Friction Analysis (N = 60)
 
+
 An empirical community field study and quantitative data audit evaluating Unified Payments Interface (UPI) adoption rates, user experience (UX) friction points, and senior citizen onboarding barriers across **60 residents** in the **Mumbai Metropolitan Region (Badlapur, Thane, Kalyan, Ghatkopar, Ambernath, Dombivli)**.
 
 
