@@ -1,0 +1,61 @@
+respondent_id,age_cohort,gender,mmr_locality,adoption_status,transaction_frequency,primary_friction_barrier,preferred_upi_app,security_concern_level,field_onboarding_intervention,field_notes
+U01,18-25,Male,Badlapur,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U02,18-25,Female,Thane,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U03,18-25,Male,Kalyan,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U04,18-25,Female,Ghatkopar,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U05,18-25,Male,Ambernath,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U06,18-25,Female,Dombivli,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U07,18-25,Male,Badlapur,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U08,18-25,Female,Thane,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U09,18-25,Male,Kalyan,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U10,18-25,Female,Ghatkopar,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U11,18-25,Male,Ambernath,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U12,18-25,Female,Dombivli,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U13,18-25,Male,Badlapur,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U14,18-25,Female,Thane,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U15,18-25,Male,Kalyan,Active Daily User,Daily (5+ txns/day),None,GPay,Low,Completed,Fast QR scanning for transit and retail
+U16,18-25,Female,Ghatkopar,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,PhonePe,Low,Completed,Occasional bank server drop during peak hours
+U17,18-25,Male,Ambernath,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,PhonePe,Low,Completed,Occasional bank server drop during peak hours
+U18,18-25,Female,Dombivli,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,PhonePe,Low,Completed,Occasional bank server drop during peak hours
+U19,26-40,Male,Badlapur,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U20,26-40,Female,Thane,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U21,26-40,Male,Kalyan,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U22,26-40,Female,Ghatkopar,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U23,26-40,Male,Ambernath,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U24,26-40,Female,Dombivli,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U25,26-40,Male,Badlapur,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U26,26-40,Female,Thane,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U27,26-40,Male,Kalyan,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U28,26-40,Female,Ghatkopar,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U29,26-40,Male,Ambernath,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U30,26-40,Female,Dombivli,Active Daily User,Daily (2-4 txns/day),None,GPay,Low,Completed,"Uses UPI for utility bills, groceries, and commute"
+U31,26-40,Male,Badlapur,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,Paytm,Medium,Completed,Prefers UPI Lite for small merchant payments
+U32,26-40,Female,Thane,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,Paytm,Medium,Completed,Prefers UPI Lite for small merchant payments
+U33,26-40,Male,Kalyan,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,Paytm,Medium,Completed,Prefers UPI Lite for small merchant payments
+U34,26-40,Female,Ghatkopar,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,Paytm,Medium,Completed,Prefers UPI Lite for small merchant payments
+U35,26-40,Male,Ambernath,Active Daily User,Daily (2-4 txns/day),Bank Server Timeout,Paytm,Medium,Completed,Prefers UPI Lite for small merchant payments
+U36,26-40,Female,Dombivli,Occasional / Assisted,Weekly,Fraud / Phishing Anxiety,PhonePe,High,Completed,Avoids linking primary salary account
+U37,41-59,Male,Badlapur,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U38,41-59,Female,Thane,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U39,41-59,Male,Kalyan,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U40,41-59,Female,Ghatkopar,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U41,41-59,Male,Ambernath,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U42,41-59,Female,Dombivli,Active Daily User,Daily (1-2 txns/day),None,GPay,Low,Completed,Comfortable with QR merchant payments
+U43,41-59,Male,Badlapur,Regular User,3-4 times/week,Bank Server Timeout,PhonePe,Medium,Completed,Hesitates when payment stays pending
+U44,41-59,Female,Thane,Regular User,3-4 times/week,Bank Server Timeout,PhonePe,Medium,Completed,Hesitates when payment stays pending
+U45,41-59,Male,Kalyan,Regular User,3-4 times/week,Bank Server Timeout,PhonePe,Medium,Completed,Hesitates when payment stays pending
+U46,41-59,Female,Ghatkopar,Occasional / Assisted,Monthly / Family Assisted,Fraud / Phishing Anxiety,GPay,High,Guided Onboarded,Worried about accidental transfer or scam links
+U47,41-59,Male,Ambernath,Occasional / Assisted,Monthly / Family Assisted,Fraud / Phishing Anxiety,GPay,High,Guided Onboarded,Worried about accidental transfer or scam links
+U48,41-59,Female,Dombivli,Occasional / Assisted,Monthly / Family Assisted,Fraud / Phishing Anxiety,GPay,High,Guided Onboarded,Worried about accidental transfer or scam links
+U49,60+ (Senior Citizen),Male,Badlapur,Regular User,3-4 times/week,Small Font / UI Complexity,GPay,Medium,Completed,Uses UPI at trusted local pharmacies and grocers
+U50,60+ (Senior Citizen),Female,Thane,Regular User,3-4 times/week,Small Font / UI Complexity,GPay,Medium,Completed,Uses UPI at trusted local pharmacies and grocers
+U51,60+ (Senior Citizen),Male,Kalyan,Regular User,3-4 times/week,Small Font / UI Complexity,GPay,Medium,Completed,Uses UPI at trusted local pharmacies and grocers
+U52,60+ (Senior Citizen),Female,Ghatkopar,Regular User,3-4 times/week,Small Font / UI Complexity,GPay,Medium,Completed,Uses UPI at trusted local pharmacies and grocers
+U53,60+ (Senior Citizen),Male,Ambernath,Regular User,3-4 times/week,Small Font / UI Complexity,GPay,Medium,Completed,Uses UPI at trusted local pharmacies and grocers
+U54,60+ (Senior Citizen),Female,Dombivli,Occasional / Assisted,Monthly / Family Assisted,PIN Entry & UI Friction,PhonePe,High,Guided Onboarded,Finds multi-step PIN & amount confirmation confusing
+U55,60+ (Senior Citizen),Male,Badlapur,Occasional / Assisted,Monthly / Family Assisted,PIN Entry & UI Friction,PhonePe,High,Guided Onboarded,Finds multi-step PIN & amount confirmation confusing
+U56,60+ (Senior Citizen),Female,Thane,Occasional / Assisted,Monthly / Family Assisted,PIN Entry & UI Friction,PhonePe,High,Guided Onboarded,Finds multi-step PIN & amount confirmation confusing
+U57,60+ (Senior Citizen),Male,Kalyan,Occasional / Assisted,Monthly / Family Assisted,PIN Entry & UI Friction,PhonePe,High,Guided Onboarded,Finds multi-step PIN & amount confirmation confusing
+U58,60+ (Senior Citizen),Female,Ghatkopar,Cash-Preferred / Non-User,Rarely / Cash Only,Fraud / Phishing Anxiety,None,High,Guided Onboarded,Fears unauthorized debit; onboarded with safety checklist
+U59,60+ (Senior Citizen),Male,Ambernath,Cash-Preferred / Non-User,Rarely / Cash Only,Fraud / Phishing Anxiety,None,High,Guided Onboarded,Fears unauthorized debit; onboarded with safety checklist
+U60,60+ (Senior Citizen),Female,Dombivli,Cash-Preferred / Non-User,Rarely / Cash Only,Fraud / Phishing Anxiety,None,High,Guided Onboarded,Fears unauthorized debit; onboarded with safety checklist
