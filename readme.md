@@ -58,5 +58,5 @@ To verify that generational gaps in UPI adoption, UX friction, and security anxi
 * `upi_adoption_community_survey_60.csv` — Anonymized 60-record community field survey dataset (`U01`–`U60`).
 * `upi_adoption_analysis.py` — Standalone Python script computing cohort metrics, Chi-Square hypothesis tests, Cramer's V effect sizes, and generating the comparison chart.
 * `upi_adoption_queries.sql` — Relational SQL schema and segmentation queries isolating senior citizen onboarding bottlenecks.
-* `upi_adoption_cohort_comparison.png` — High-resolution chart comparing Independent UPI Adoption vs. UX/Security Friction Incidence across age cohorts.
+* `upi-image.png` — High-resolution chart comparing Independent UPI Adoption vs. UX/Security Friction Incidence across age cohorts.
 * `README.md` — Project documentation, statistical summary, and product recommendations.
